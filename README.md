@@ -1,4 +1,6 @@
-# ÉPICENTRE
+# ÉPICENTRE — Portfolio Risk Intelligence
+
+**Project focus:** ETF look-through, concentration risk and evidence-grounded historical portfolio replay. A team datathon project; all showcased orders are simulated.
 
 **Know what you own. Know what you risk.**
 
